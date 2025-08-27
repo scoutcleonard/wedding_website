@@ -141,7 +141,6 @@ if (!require(librarian)) {
 # load packages
 shelf(tidyverse, here, ARTofR, ggplot2, leaflet, htmlwidgets)
 
-# Example: Your favorite places
 places <- tribble(
   ~name,                ~lat,     ~lng,       ~description,     ~type,
   "Lovely's + Two Pitchers",          
@@ -342,7 +341,7 @@ places <- tribble(
   'Food',
   'Kingfish Pub',
   37.838425,-122.262442,
-  'Great bar in the temescal neighborhood. Theyve got popcorn and shuffle board!',
+  "Great bar in the temescal neighborhood. They've got popcorn and shuffle board!",
   'Bar',
   'Marufuku Ramen Shop',
   37.835078,-122.262578,
@@ -371,7 +370,15 @@ places <- tribble(
   'Highwire Coffee Roasters',
   37.890412, -122.291572,
   "Flowerland Nursery has a coffee truck nestled amongst the fig trees and sage bushes - Highwire :) You can grab a coffee to go and browse the beautifully arranged plants and sweet gift shop.",
-  'Cafe'
+  'Cafe',
+  'Juanita and Maude',
+  37.890998,-122.298948,
+  'An intimate neighborhood spot with beautiful cocktails and seasonal American fare.',
+  'Food',
+  'Secrets of Tiger',
+  37.84713,-122.291417,
+  "We love the funky neon lights and houseplant jungle inside this little restaurant. The menu is Thai food with a Hainan twist, inspired by the chef's heritage.",
+  'Food'
   )
 ```
 
