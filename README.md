@@ -2,7 +2,7 @@
   <img src="images/poppy_logo.png" alt="California poppy" width="90">
 </p>
 
-<h1 align="center">Shane & Scout's Berkeley Wedding 🧡 </h1>
+<h1 align="center">Shane & Scout's Berkeley Wedding </h1>
 
 <p align="center">
   <em>A homemade wedding website for a September 12, 2025 celebration in Berkeley, CA ♡</em><br>
@@ -17,7 +17,7 @@ When it came time to plan our wedding, we did what any two nerds would do: we bu
 
 The site was designed with a **coastal California wildflower** feel (poppies! ocean air! golden hills!) and it doubles as a love letter to our 7 years living in the East Bay. Beyond the usual logistics, it's full of personal tributes: years of photos, our **1 Second Everyday** videos, and a map of all our favorite NorCal haunts.
 
-Built with 🧡 by [Shane](https://shaned16.github.io) and [Scout](https://github.com/scoutcleonard) using [Quarto](https://quarto.org), hosted on GitHub Pages.
+Built with ♡ by [Shane](https://shaned16.github.io) and [Scout](https://github.com/scoutcleonard) using [Quarto](https://quarto.org), hosted on GitHub Pages.
 
 ## What's inside
 
@@ -32,7 +32,7 @@ Built with 🧡 by [Shane](https://shaned16.github.io) and [Scout](https://githu
 
 ## Borrowing this for your own wedding?
 
-Please do! 💐 Feel free to fork it and make it yours. Just swap out our photos, words, and favorite coffee spots for your own. If it helps you build something you love, we'd be thrilled to hear about it :)
+Please do! Feel free to fork it and make it yours. Just swap out our photos, words, and favorite coffee spots for your own. If it helps you build something you love, we'd be thrilled to hear about it :)
 
 ---
 
